@@ -1,5 +1,8 @@
 # Orb
 
+[![CI](https://github.com/GabrielFrigo4/orb/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielFrigo4/orb/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
+
 ## The Async Micro-Kernel for Lua
 
 **Orb** is a next-generation backend runtime that combines the raw performance of **Rust** asynchronous I/O with the lightweight scripting capabilities of **Lua 5.5**.
